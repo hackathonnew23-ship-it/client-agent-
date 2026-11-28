@@ -2,7 +2,7 @@
 
 An AI appointment booking agent that a clinic website can embed. Built for Build 4 Karnataka, Mangaluru, Problem Statement 1 (Foxwel.ai).
 
-**Team:** [team name] · [B4K-MLR-XX] · [members] · [college]
+**Team:** [akatsuki] · [B4K-MLR-XX] · [NITHYA.C,SHREEPRADA AND JEEVAN.M.GOWDA] · [MITE AND GMU]
 **Live demo:** [link]
 
 ## What works today
