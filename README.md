@@ -3,7 +3,7 @@
 An AI appointment booking agent that a clinic website can embed. Built for Build 4 Karnataka, Mangaluru, Problem Statement 1 (Foxwel.ai).
 
 **Team:** [akatsuki] · [B4K-MLR-XX] · [NITHYA.C,SHREEPRADA AND JEEVAN.M.GOWDA] · [MITE AND GMU]
-**Live demo:** [link]
+**Live demo:** [https://keen-baklava-693ca3.netlify.app]
 
 ## What works today
 - Booking journey in chat: doctor, date, slot, 5-minute hold, waitlist
